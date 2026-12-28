@@ -1,347 +1,462 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Yuvatha Creations | Dynamics 365 & Career Guidance</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalva Samara Simha Reddy | Dynamics 365 CRM & Power Platform Developer</title>
 
-<!-- SEO META TAGS -->
-<meta name="description" content="Yuvatha Creations by Samara Reddy – Dynamics 365 & Power Platform Developer. Career guidance, CRM tutorials, real-world industry insights, and creative YouTube content.">
-<meta name="keywords" content="Yuvatha Creations, Dynamics 365 Developer, Power Platform, Career Guidance, CRM Developer, Samara Reddy, YouTube Tech Channel">
-<meta name="author" content="Samara Simha Reddy Kalva">
-<meta name="robots" content="index, follow">
+  <meta name="description" content="Portfolio of Kalva Samara Simha Reddy — Microsoft Dynamics 365 CRM & Power Platform Developer with 4.5+ years of experience in Dynamics 365 CE, Power Apps, Power Automate, Dataverse, C# Plugins, Copilot Studio, and Azure DevOps.">
+  <meta name="keywords" content="Kalva Samara Simha Reddy, Dynamics 365 CRM Developer, Power Platform Developer, Power Apps, Power Automate, Dataverse, Copilot Studio, Azure DevOps, Wipro, BITS Pilani">
+  <meta name="author" content="Kalva Samara Simha Reddy">
+  <meta name="robots" content="index, follow">
 
-<!-- Open Graph (Google + Social Preview) -->
-<meta property="og:title" content="Yuvatha Creations">
-<meta property="og:description" content="Learn • Build • Inspire | Dynamics 365 | Power Platform | Career Guidance">
-<meta property="og:type" content="website">
+  <meta property="og:title" content="Kalva Samara Simha Reddy | Dynamics 365 CRM & Power Platform Developer">
+  <meta property="og:description" content="4.5+ years of enterprise CRM, Power Platform, Dataverse, C# Plugins, and Microsoft Copilot Studio AI agent development.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/K_Samara_Reddy.png">
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
-
-<style>
-:root {
-  --bg: linear-gradient(135deg,#050505,#0e1f18);
-  --card: rgba(15,46,35,0.65);
-  --text: #eafff6;
-  --accent: #2aff9a;
-  --border: rgba(60,255,176,0.2);
-}
-
-.light {
-  --bg: linear-gradient(135deg,#f7fffb,#e6fff3);
-  --card: #ffffff;
-  --text: #063325;
-  --accent: #1dbf73;
-  --border: #c8f5e1;
-}
-
-body{
-  margin:0;
-  font-family:'Poppins',sans-serif;
-  background:var(--bg);
-  color:var(--text);
-  transition:.4s;
-}
-
-/* Progress bar */
-#progressBar{
-  position:fixed;
-  top:0;left:0;
-  height:4px;
-  width:0%;
-  background:var(--accent);
-  z-index:9999;
-}
-
-/* Marquee */
-.marquee{
-  background:#000;
-  color:var(--accent);
-  padding:8px;
-  overflow:hidden;
-  white-space:nowrap;
-}
-.marquee span{
-  display:inline-block;
-  padding-left:100%;
-  animation:scroll 14s linear infinite;
-}
-@keyframes scroll{
-  from{transform:translateX(0)}
-  to{transform:translateX(-100%)}
-}
-
-/* Header */
-header{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  padding:25px 30px;
-  background:radial-gradient(circle at top,#0f3d2e,#020202);
-  position:relative;
-}
-.light header{
-  background:linear-gradient(135deg,#eafff6,#c8f5e1);
-}
-
-.header-left{
-  display:flex;
-  align-items:center;
-  gap:18px;
-}
-
-.profile-pic{
-  width:80px;
-  height:80px;
-  border-radius:50%;
-  border:3px solid var(--accent);
-  box-shadow:0 0 18px rgba(60,255,176,.6);
-}
-
-header h1{
-  font-size:36px;
-  margin:0;
-  font-weight:800;
-  letter-spacing:3px;
-  text-shadow:0 0 15px rgba(60,255,176,.6);
-}
-
-header p{
-  margin:4px 0 0;
-  font-size:14px;
-}
-
-/* Toggle */
-.switch{
-  position:relative;
-  width:55px;
-  height:28px;
-}
-.switch input{display:none}
-.slider{
-  position:absolute;
-  inset:0;
-  background:#ccc;
-  border-radius:30px;
-  cursor:pointer;
-}
-.slider:before{
-  content:"";
-  position:absolute;
-  height:22px;
-  width:22px;
-  left:3px;
-  bottom:3px;
-  background:white;
-  border-radius:50%;
-  transition:.4s;
-}
-input:checked + .slider{
-  background:var(--accent);
-}
-input:checked + .slider:before{
-  transform:translateX(26px);
-}
-
-/* Tabs */
-.tabs{
-  display:flex;
-  justify-content:center;
-  gap:15px;
-  padding:18px;
-  flex-wrap:wrap;
-}
-.tabs button{
-  padding:12px 34px;
-  border-radius:50px;
-  border:none;
-  background:var(--card);
-  color:var(--text);
-  cursor:pointer;
-}
-.tabs button.active{
-  background:var(--accent);
-  color:#000;
-  box-shadow:0 0 18px rgba(60,255,176,.8);
-}
-
-/* Content */
-.content{
-  display:none;
-  max-width:1000px;
-  margin:auto;
-  padding:30px;
-}
-.content.active{display:block}
-
-/* Cards */
-.card{
-  backdrop-filter:blur(10px);
-  background:var(--card);
-  border-radius:22px;
-  padding:28px;
-  margin-bottom:25px;
-  border:1px solid var(--border);
-  box-shadow:0 15px 30px rgba(0,0,0,.4);
-}
-
-/* Skill bars */
-.bar{
-  background:#ddd;
-  height:10px;
-  border-radius:20px;
-  overflow:hidden;
-  margin-bottom:15px;
-}
-.bar span{
-  display:block;
-  height:100%;
-  background:linear-gradient(90deg,var(--accent),#00ffcc);
-}
-
-/* Video */
-.video{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  flex-wrap:wrap;
-}
-.video a{
-  color:var(--accent);
-  font-weight:600;
-}
-
-/* Button */
-.btn{
-  display:inline-block;
-  padding:12px 30px;
-  border-radius:30px;
-  background:var(--accent);
-  color:#000;
-  text-decoration:none;
-  font-weight:600;
-}
-
-footer{
-  text-align:center;
-  padding:20px;
-  background:#000;
-  color:#7fffd4;
-}
-</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
 
-<div id="progressBar"></div>
+  <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
 
-<div class="marquee">
-  <span>✨ Welcome to my channel – Yuvatha Creations | Learn • Build • Inspire ✨</span>
-</div>
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="#top" class="brand-link">
+        <img src="assets/K_Samara_Reddy.png" alt="Kalva Samara Simha Reddy" class="brand-avatar">
+        <span class="brand-name">Kalva Samara Simha Reddy</span>
+      </a>
 
-<header>
-  <div class="header-left">
-    <img src="Picsart_24-11-27_00-31-02-678.jpg" class="profile-pic">
-    <div>
-      <h1>YUVATHA CREATIONS</h1>
-      <p>Developer | Editor | Designer | Career Guidance</p>
+      <nav id="navLinks" class="nav-links" aria-label="Primary Navigation">
+        <a href="#expertise">Expertise</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to light mode">☀️</button>
+        <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
     </div>
-  </div>
+  </header>
 
-  <label class="switch">
-    <input type="checkbox" onchange="toggleTheme()">
-    <span class="slider"></span>
-  </label>
-</header>
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-kicker">Bengaluru, India • Open to Enterprise CRM &amp; AI Solutions</div>
+          <h1 class="hero-title">Kalva Samara Simha Reddy</h1>
+          <div class="hero-role">Microsoft Dynamics 365 CRM &amp; Power Platform Developer</div>
+          <p class="hero-summary">
+            Enterprise CRM &amp; Business Automation Developer with <strong>4.5+ years of experience</strong> at Wipro designing, customizing, and delivering scalable solutions across Dynamics 365 CE, Power Apps, Power Automate, Microsoft Dataverse, C# Plugins, Azure DevOps, and Microsoft Copilot Studio. M.Tech in Software Systems from BITS Pilani (WILP).
+          </p>
 
-<div class="tabs">
-  <button class="tabBtn active" onclick="openTab('portfolio',this)">My Portfolio</button>
-  <button class="tabBtn" onclick="openTab('youtube',this)">YouTube Channel</button>
-</div>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary" id="ctaContactBtn">Get in Touch</a>
+            <a href="https://www.linkedin.com/in/kalva-samara-simha-reddy-b5a324208" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="ctaLinkedinBtn">LinkedIn Profile</a>
+            <a href="#experience" class="btn btn-secondary" id="ctaProjectsBtn">View Projects</a>
+          </div>
 
-<!-- PORTFOLIO -->
-<div id="portfolio" class="content active">
+          <div class="hero-metrics">
+            <div class="metric-card tilt-3d">
+              <div class="metric-value">4.5+ Yrs</div>
+              <div class="metric-label">D365 &amp; Power Platform</div>
+            </div>
+            <div class="metric-card tilt-3d">
+              <div class="metric-value">20+</div>
+              <div class="metric-label">Vantage Circle Awards</div>
+            </div>
+            <div class="metric-card tilt-3d">
+              <div class="metric-value">7x</div>
+              <div class="metric-label">Microsoft Certifications</div>
+            </div>
+          </div>
+        </div>
 
-<div class="card">
-<h2>👤 About Me</h2>
-<p>
-Microsoft Dynamics 365 & Power Platform Developer with 3.6+ years of industry experience 🚀
-<br><br>
-I specialize in Dynamics 365 CE, Power Automate, and Microsoft Power Platform.
-<br><br>
-Email : samarareddykalva@gmail.com
-</p>
-</div>
+        <div class="hero-stage">
+          <div class="profile-3d-frame tilt-3d">
+            <div class="profile-photo-wrap">
+              <img src="assets/K_Samara_Reddy.png" alt="Kalva Samara Simha Reddy — Microsoft Dynamics 365 CRM &amp; Power Platform Developer" class="profile-photo">
+            </div>
+            <div class="profile-caption">
+              <div>
+                <strong>MS CRM Technical Developer</strong>
+                <span>Wipro • M.Tech BITS Pilani</span>
+              </div>
+              <span class="status-chip">D365 &amp; AI</span>
+            </div>
 
-<div class="card">
-<h2>🛠 Skills</h2>
-<p>Dynamics 365</p><div class="bar"><span style="width:90%"></span></div>
-<p>Power Platform</p><div class="bar"><span style="width:85%"></span></div>
-<p>Power Automate</p><div class="bar"><span style="width:80%"></span></div>
-</div>
+            <div class="floating-tech-badge badge-d365" title="Microsoft Dynamics 365 CRM">
+              <img src="assets/dynamics365.png" alt="Microsoft Dynamics 365 CRM">
+            </div>
+            <div class="floating-tech-badge badge-power" title="Microsoft Power Platform">
+              <img src="assets/power-platform.png" alt="Microsoft Power Platform">
+            </div>
+            <div class="floating-tech-badge badge-azure" title="Microsoft Azure &amp; DevOps">
+              <img src="assets/azure-devops.png" alt="Microsoft Azure and DevOps">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<div class="card">
-<h2>🏆 Projects</h2>
-<ul>
-<li>Doing Client Projects as D365 Developer</li>
-<li>YouTube Video Creator</li>
-<li>Master Trainer for D365 Beginners</li>
-</ul>
-</div>
+    <!-- CORE 3D PILLARS -->
+    <section id="expertise" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Core Ecosystem</span>
+          <h2 class="section-title">Microsoft Cloud, CRM &amp; Automation Architecture</h2>
+          <p class="section-subtitle">End-to-end solution delivery spanning Dynamics 365 Customer Engagement, Power Platform low-code/pro-code extensibility, and Azure DevOps ALM.</p>
+        </div>
 
-<!-- TOPMATE QR -->
-<div class="card" style="text-align:center;">
-<h2>📅 Book a 1:1 Session</h2>
-<p>Scan the QR code below to book a personal guidance session</p>
+        <div class="pillars-grid">
+          <article class="pillar-card tilt-3d reveal">
+            <div class="pillar-visual">
+              <img src="assets/dynamics365.png" alt="Dynamics 365 CRM 3D Icon">
+            </div>
+            <h3>Dynamics 365 CRM</h3>
+            <p>Designing enterprise Dynamics 365 CE &amp; Sales modules with tailored entities, forms, ribbons, sitemaps, security roles, and server-side business logic.</p>
+            <div class="chip-list">
+              <span class="chip">D365 CE</span>
+              <span class="chip">D365 Sales</span>
+              <span class="chip">C# Plugins</span>
+              <span class="chip">Ribbon Workbench</span>
+            </div>
+          </article>
 
-<img
-src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://topmate.io/samara_simha_reddy_kalva/"
-style="width:220px;background:#fff;padding:12px;border-radius:18px;box-shadow:0 0 25px rgba(0,255,170,.9);"
->
+          <article class="pillar-card tilt-3d reveal">
+            <div class="pillar-visual">
+              <img src="assets/power-platform.png" alt="Microsoft Power Platform 3D Icon">
+            </div>
+            <h3>Power Platform &amp; Copilot AI</h3>
+            <p>Building Model-Driven Apps, Dataverse data models, automated Cloud Flows, and intelligent conversational agents in Microsoft Copilot Studio.</p>
+            <div class="chip-list">
+              <span class="chip">Power Apps</span>
+              <span class="chip">Power Automate</span>
+              <span class="chip">Dataverse</span>
+              <span class="chip">Copilot Studio</span>
+            </div>
+          </article>
 
-<br><br>
-<a href="https://topmate.io/samara_simha_reddy_kalva/" target="_blank" class="btn">
-Book Slot on Topmate
-</a>
-</div>
+          <article class="pillar-card tilt-3d reveal">
+            <div class="pillar-visual">
+              <img src="assets/azure-devops.png" alt="Microsoft Azure and DevOps 3D Icon">
+            </div>
+            <h3>Azure DevOps &amp; Integrations</h3>
+            <p>Managing CI/CD pipelines from QA to Production, REST API integrations, data synchronization, and structured Agile delivery using Azure DevOps.</p>
+            <div class="chip-list">
+              <span class="chip">Azure DevOps</span>
+              <span class="chip">CI/CD ALM</span>
+              <span class="chip">REST APIs</span>
+              <span class="chip">FetchXML</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-</div>
+    <!-- TECHNICAL SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Technical Stack</span>
+          <h2 class="section-title">Skills &amp; Engineering Toolset</h2>
+        </div>
 
-<!-- YOUTUBE -->
-<div id="youtube" class="content">
+        <div class="skills-grid">
+          <div class="skill-group tilt-3d reveal">
+            <h3>Microsoft Dynamics 365</h3>
+            <div class="chip-list">
+              <span class="chip">Dynamics 365 CE</span>
+              <span class="chip">Dynamics 365 Sales</span>
+              <span class="chip">CRM Customization</span>
+              <span class="chip">Entity / Table Design</span>
+              <span class="chip">Form Customization</span>
+              <span class="chip">Ribbon Customization</span>
+              <span class="chip">Sitemap Customization</span>
+            </div>
+          </div>
 
-<div class="card">
-<h2>▶️ Featured Video</h2>
-<iframe width="100%" height="315" src="https://www.youtube.com/embed/tHnEqO__cM4" allowfullscreen></iframe>
-</div>
+          <div class="skill-group tilt-3d reveal">
+            <h3>Microsoft Power Platform</h3>
+            <div class="chip-list">
+              <span class="chip">Power Apps</span>
+              <span class="chip">Model-Driven Apps</span>
+              <span class="chip">Power Automate</span>
+              <span class="chip">Cloud Flows</span>
+              <span class="chip">Microsoft Dataverse</span>
+            </div>
+          </div>
 
-<div class="card video">
-<span>☮️ The Peace from kerala</span>
-<a href="https://youtu.be/tHnEqO__cM4?si=iEgbVYiPmHZwFO1J" target="_blank">Watch Now</a>
-</div>
+          <div class="skill-group tilt-3d reveal">
+            <h3>Programming &amp; CRM Configuration</h3>
+            <div class="chip-list">
+              <span class="chip">C#</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">Plugins</span>
+              <span class="chip">Custom Workflow Activities</span>
+              <span class="chip">FetchXML</span>
+              <span class="chip">Business Rules</span>
+              <span class="chip">Business Process Flows</span>
+              <span class="chip">Security Roles</span>
+              <span class="chip">Solution Management</span>
+            </div>
+          </div>
 
-</div>
+          <div class="skill-group tilt-3d reveal">
+            <h3>AI, Integration, Tools &amp; Azure DevOps ALM</h3>
+            <div class="chip-list">
+              <span class="chip">Microsoft Copilot Studio</span>
+              <span class="chip">AI Agent Development</span>
+              <span class="chip">Generative AI</span>
+              <span class="chip">REST API Integration</span>
+              <span class="chip">Data Synchronization</span>
+              <span class="chip">XrmToolBox</span>
+              <span class="chip">REST Builder</span>
+              <span class="chip">Azure DevOps Boards &amp; Sprints</span>
+              <span class="chip">Git Repos &amp; CI/CD (QA to Prod)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<footer>© 2026 Yuvatha Creations | All Rights Reserved</footer>
+    <!-- EXPERIENCE & PROJECTS -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Career &amp; Delivery</span>
+          <h2 class="section-title">Professional Experience &amp; Key Projects</h2>
+        </div>
 
-<script>
-function openTab(id,btn){
- document.querySelectorAll('.content').forEach(c=>c.classList.remove('active'));
- document.querySelectorAll('.tabBtn').forEach(b=>b.classList.remove('active'));
- document.getElementById(id).classList.add('active');
- btn.classList.add('active');
-}
+        <article class="experience-card tilt-3d reveal">
+          <div class="exp-top">
+            <div>
+              <h3 class="exp-role">MS CRM Technical Developer</h3>
+              <div class="exp-company">Wipro • Enterprise Dynamics 365 &amp; Power Platform</div>
+            </div>
+            <span class="exp-date">July 2022 – Present</span>
+          </div>
+          <ul class="bullet-list">
+            <li>Developed and customized Microsoft Dynamics 365 CE and Power Platform solutions to address complex enterprise business requirements.</li>
+            <li>Implemented CRM form, ribbon, and sitemap customizations, business rules, workflows, JavaScript extensions, entity configurations, and security roles.</li>
+            <li>Built C# Plugins and Custom Workflow Activities for server-side CRM business logic, alongside Power Automate flows and REST API integrations for external data synchronization.</li>
+            <li>Managed CRM solution export/import activities, environment movements, application deployments, and production support.</li>
+            <li>Developed AI-powered agents using Microsoft Copilot Studio and explored AI-driven extensions within the Microsoft ecosystem.</li>
+            <li>Conducted Knowledge Transfer (KT) and training sessions for four new joiners; received <strong>20+ recognition certifications</strong> from management and client appreciation via Vantage Circle.</li>
+          </ul>
+        </article>
 
-function toggleTheme(){
- document.body.classList.toggle("light");
-}
+        <div class="projects-grid">
+          <article class="project-card tilt-3d reveal">
+            <div class="project-header">
+              <img src="assets/dynamics365.png" alt="E.ON Dynamics 365 Project" class="project-icon">
+              <div>
+                <div class="project-meta">German Utility • B2B &amp; B2C</div>
+                <h3>E.ON – Heat &amp; DE Solar</h3>
+              </div>
+            </div>
+            <ul class="bullet-list">
+              <li>Supported and enhanced the Dynamics 365 Sales module for E.ON’s Heat and DE Solar applications across B2B and B2C scenarios.</li>
+              <li>Contributed to building a heat pump sales platform integrating partner companies and craftsman subsidiary companies.</li>
+              <li>Delivered Plugins, Custom Workflow Activities, Custom APIs, Business Rules, JavaScript, Power Automate Flows, and Ribbon Customizations.</li>
+              <li>Coordinated with Frontend, CIAM, and Middleware teams for API integrations, notifications, and data synchronization.</li>
+              <li>Utilized Azure DevOps dashboards, Wiki, Repos, and CI/CD pipelines from QA to Production, while mentoring junior developers.</li>
+            </ul>
+            <div class="chip-list">
+              <span class="chip">Dynamics 365 CRM</span>
+              <span class="chip">Dataverse</span>
+              <span class="chip">C# &amp; JS</span>
+              <span class="chip">Power Automate</span>
+              <span class="chip">REST APIs</span>
+              <span class="chip">Salesforce</span>
+            </div>
+          </article>
 
-window.onscroll=()=>{
- let s=document.documentElement.scrollTop;
- let h=document.documentElement.scrollHeight-document.documentElement.clientHeight;
- document.getElementById("progressBar").style.width=(s/h)*100+"%";
-}
-</script>
+          <article class="project-card tilt-3d reveal">
+            <div class="project-header">
+              <img src="assets/power-platform.png" alt="Hospital Management System Power Platform Project" class="project-icon">
+              <div>
+                <div class="project-meta">M.Tech Dissertation • BITS Pilani</div>
+                <h3>Hospital Management System (Power Platform &amp; Copilot AI)</h3>
+              </div>
+            </div>
+            <ul class="bullet-list">
+              <li>Designed and built a custom Hospital Management System using Power Apps Model-Driven Apps, Microsoft Dataverse, C# Plugins, JavaScript, and Power Automate.</li>
+              <li>Implemented server-side validations, duplicate record prevention, patient-record linking, and appointment &amp; bed-management workflows.</li>
+              <li>Automated appointment notifications and follow-up reminders via Power Automate Cloud Flows.</li>
+              <li>Integrated AI Builder and Microsoft Copilot Studio with Dataverse MCP for AI-assisted clinical information review and conversational hospital support.</li>
+              <li>Configured role-based security and evaluated P95 latency, throughput, error rates, workflow efficiency, and 3-year TCO against traditional web apps.</li>
+            </ul>
+            <div class="chip-list">
+              <span class="chip">Model-Driven Apps</span>
+              <span class="chip">Dataverse MCP</span>
+              <span class="chip">Copilot Studio</span>
+              <span class="chip">AI Builder</span>
+              <span class="chip">C# Plugins</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Credentials</span>
+          <h2 class="section-title">Microsoft Certifications &amp; Applied Skills</h2>
+        </div>
+
+        <div class="certs-grid">
+          <div class="cert-card tilt-3d reveal">
+            <span class="cert-code">PL-200</span>
+            <div class="cert-title">Microsoft Power Platform Functional Consultant Associate</div>
+            <div class="cert-issuer">Microsoft Certified</div>
+          </div>
+          <div class="cert-card tilt-3d reveal">
+            <span class="cert-code">AB-410</span>
+            <div class="cert-title">Intelligent Applications Builder Associate</div>
+            <div class="cert-issuer">Microsoft Certified</div>
+          </div>
+          <div class="cert-card tilt-3d reveal">
+            <span class="cert-code">AB-620</span>
+            <div class="cert-title">AI Agent Builder Associate</div>
+            <div class="cert-issuer">Microsoft Certified</div>
+          </div>
+          <div class="cert-card tilt-3d reveal">
+            <span class="cert-code">MB-910</span>
+            <div class="cert-title">Microsoft Dynamics 365 Fundamentals</div>
+            <div class="cert-issuer">Microsoft Certified</div>
+          </div>
+          <div class="cert-card tilt-3d reveal">
+            <span class="cert-code">PL-900</span>
+            <div class="cert-title">Microsoft Power Platform Fundamentals</div>
+            <div class="cert-issuer">Microsoft Certified</div>
+          </div>
+          <div class="cert-card tilt-3d reveal">
+            <span class="cert-code">PL-7003</span>
+            <div class="cert-title">Create and Manage Model-Driven Apps with Power Apps and Dataverse</div>
+            <div class="cert-issuer">Microsoft Applied Skills</div>
+          </div>
+          <div class="cert-card tilt-3d reveal">
+            <span class="cert-code">APL-7008</span>
+            <div class="cert-title">Create Agents in Microsoft Copilot Studio</div>
+            <div class="cert-issuer">Microsoft Applied Skills</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Academic Background</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="edu-grid">
+          <div class="edu-card tilt-3d reveal">
+            <div>
+              <h3>M.Tech – Software Systems (WILP)</h3>
+              <div class="edu-school">BITS Pilani</div>
+              <div class="edu-score">Work Integrated Learning Program</div>
+            </div>
+            <span class="edu-year">2026</span>
+          </div>
+
+          <div class="edu-card tilt-3d reveal">
+            <div>
+              <h3>B.Sc. – Computer Science (MPCS)</h3>
+              <div class="edu-school">Sri Venkateswara Degree College, Kadapa, AP</div>
+              <div class="edu-score">Percentage: 80%</div>
+            </div>
+            <span class="edu-year">2022</span>
+          </div>
+
+          <div class="edu-card tilt-3d reveal">
+            <div>
+              <h3>Class XII – M.P.C</h3>
+              <div class="edu-school">Dr. Pandra Koteswaramma Junior College, Kadapa, AP</div>
+              <div class="edu-score">Percentage: 82.5%</div>
+            </div>
+            <span class="edu-year">2018</span>
+          </div>
+
+          <div class="edu-card tilt-3d reveal">
+            <div>
+              <h3>Class X</h3>
+              <div class="edu-school">Zilla Parishad High School Boys, Chinnamandem, Kadapa, AP</div>
+              <div class="edu-score">Percentage: 93%</div>
+            </div>
+            <span class="edu-year">2016</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Connect</span>
+          <h2 class="section-title">Let’s Build Enterprise Solutions Together</h2>
+          <p class="section-subtitle">Languages: English, Telugu • Interests: Reading, Writing, Learning New Technologies</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card tilt-3d reveal">
+            <h3>Direct Contact</h3>
+            <div class="contact-items">
+              <a href="mailto:Samarareddy164@gmail.com" class="contact-item">
+                <span>Email</span>
+                <strong>Samarareddy164@gmail.com</strong>
+              </a>
+              <a href="tel:+917794060450" class="contact-item">
+                <span>Phone</span>
+                <strong>+91 7794060450</strong>
+              </a>
+              <a href="https://www.linkedin.com/in/kalva-samara-simha-reddy-b5a324208" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <span>LinkedIn</span>
+                <strong>linkedin.com/in/kalva-samara-simha-reddy-b5a324208</strong>
+              </a>
+              <div class="contact-item">
+                <span>Location</span>
+                <strong>Bengaluru, India</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="topmate-card tilt-3d reveal">
+            <h3>Book a 1:1 Session</h3>
+            <p class="section-subtitle" style="margin-top:0;">Scan or click below to schedule a Dynamics 365 &amp; Power Platform guidance session on Topmate.</p>
+            <div class="qr-frame">
+              <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://topmate.io/samara_simha_reddy_kalva/" alt="Topmate 1:1 Session QR Code">
+            </div>
+            <a href="https://topmate.io/samara_simha_reddy_kalva/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="topmateBtn">
+              Book Slot on Topmate
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      © 2026 Kalva Samara Simha Reddy • Microsoft Dynamics 365 CRM &amp; Power Platform Developer
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>

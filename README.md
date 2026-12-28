@@ -1,71 +1,29 @@
-# Yuvatha Creations 🌐
+# Kalva Samara Simha Reddy — Portfolio
 
-Welcome to **Yuvatha Creations** — my personal portfolio and YouTube showcase website.
+Personal 3D-styled portfolio website for **Kalva Samara Simha Reddy**, Microsoft Dynamics 365 CRM & Power Platform Developer.
 
-This website highlights my professional skills, projects, and creative work, along with my YouTube content focused on learning, career guidance, and creativity.
+## Overview
 
----
+- **Role:** MS CRM Technical Developer at Wipro (4.5+ years of experience)
+- **Education:** M.Tech in Software Systems (WILP), BITS Pilani (2026)
+- **Core Stack:** Microsoft Dynamics 365 CE & Sales, Power Apps (Model-Driven Apps), Power Automate, Microsoft Dataverse, C# Plugins, Custom Workflow Activities, JavaScript, FetchXML, REST APIs, Microsoft Copilot Studio, and Azure DevOps ALM.
 
-## 🔥 About the Project
+## Features
 
-Yuvatha Creations is a personal website built using **HTML, CSS, and JavaScript** and hosted using **GitHub Pages**.
+- Interactive 3D perspective cards with pointer-tracking tilt and depth layers
+- Dark and Light mode toggle with `localStorage` persistence
+- Custom 3D PNG visuals for Dynamics 365 CRM, Power Platform, and Azure DevOps
+- Full resume coverage: Experience, E.ON & M.Tech Dissertation projects, 7x Microsoft Certifications & Applied Skills, Education, and Contact / Topmate 1:1 booking
 
-The website includes:
-- A professional portfolio section
-- Skills and project highlights
-- YouTube channel showcase
-- Modern responsive design
+## Structure
 
----
+- `index.html` — Semantic HTML5 portfolio layout
+- `styles.css` — Vanilla CSS with 3D transforms, glassmorphism, and responsive breakpoints
+- `script.js` — 3D tilt interaction, scroll progress, reveal animations, and theme toggle
+- `assets/` — Profile photo (`K_Samara_Reddy.png`) and 3D tech PNGs (`dynamics365.png`, `power-platform.png`, `azure-devops.png`)
 
-## 🛠 Technologies Used
+## Contact
 
-- HTML5
-- CSS3
-- JavaScript
-- GitHub Pages
-
----
-
-## 🌐 Live Website
-
-👉 Visit here:  
-https://yuvatha.github.io
-
----
-
-## 📺 YouTube Channel
-
-Check out my YouTube channel for tutorials, career guidance, and creative content:
-
-🔗 https://www.youtube.com/@YourChannelName
-
----
-
-## 👤 About Me
-
-I am a Microsoft Dynamics 365 & Power Platform Developer with 3.6+ years of industry experience.
-
-I’m passionate about:
-- Teaching & mentoring beginners
-- Sharing real-world industry insights
-- Creating meaningful digital content
-
----
-
-## 📬 Contact
-
-📧 Email: samarareddykalva@gmail.com
-
----
-
-## ⭐ Support
-
-If you find this project useful or inspiring:
-- Give this repository a ⭐
-- Share feedback
-- Support my YouTube channel
-
----
-
-© 2026 Yuvatha Creations
+- **Email:** Samarareddy164@gmail.com
+- **LinkedIn:** [kalva-samara-simha-reddy-b5a324208](https://www.linkedin.com/in/kalva-samara-simha-reddy-b5a324208)
+- **Location:** Bengaluru, India
